@@ -1,11 +1,11 @@
-# DevArt RSS Widgets for Joomla
+# DevArt RSS Widgets
 
 Professional RSS and Joomla Content widget platform for Joomla 6, designed for publishers, newspapers, magazines, portals, municipalities, organizations and high-traffic websites.
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.2.3-orange)
-![License](https://img.shields.io/badge/License-GPLv3-red)
+![Release](https://img.shields.io/badge/Version-1.2.4-orange)
+![License](https://img.shields.io/badge/License-GPL--3.0--or--later-red)
 
 ---
 
@@ -209,7 +209,7 @@ Supports Joomla native updates via GitHub.
 
 Update Server:
 
-https://raw.githubusercontent.com/devartgr/joomla-devart-rss-widgets/main/update.xml
+https://raw.githubusercontent.com/devartgr/devart-rss-widgets/main/update.xml
 
 ---
 
@@ -294,13 +294,31 @@ Not Supported:
 
 ## Current Version
 
-1.2.3
+1.2.4
+
+---
+
+## Version 1.2.4
+
+### What's New in 1.2.4
+
+- First-party code licensed under GNU GPL version 3 or later (GPL-3.0-or-later)
+- Full GPL-3.0 license text shipped in the package ZIP and every inner extension ZIP
+- GitHub repository renamed to `devart-rss-widgets`; package update site migrates to the new URL
+- Dashboard hub cards for GitHub, JED and Demo
+
+### Compatibility
+
+- Existing RSS and Joomla Content widgets remain fully compatible
+- Existing embeds continue to function
+- Existing scheduler and cron workflows remain valid
+- No database migration required from 1.2.3
 
 ---
 
 ## Version 1.2.3
 
-DevArt RSS Widgets **1.2.3** is the current **public** release.
+Previous public release.
 
 ### Highlights in 1.2.3
 
@@ -322,7 +340,7 @@ DevArt RSS Widgets **1.2.3** is the current **public** release.
 
 ## Version 1.2.2
 
-Previous public release.
+Earlier public release.
 
 ### Highlights in 1.2.2
 
@@ -404,13 +422,13 @@ https://devart.gr
 
 GitHub Repository:
 
-https://github.com/devartgr/joomla-devart-rss-widgets
+https://github.com/devartgr/devart-rss-widgets
 
 ---
 
 ## License
 
-GNU General Public License v3.0 (GPLv3)
+GNU General Public License version 3 or later (GPL-3.0-or-later)
 
 ---
 
@@ -421,3 +439,6 @@ This software is provided "as is", without warranty of any kind.
 DevArt shall not be held liable for any damages, data loss, downtime, security incidents, business interruption, loss of profits, or other consequences arising from the use or inability to use this software.
 
 Always test updates in a staging environment before deploying to production systems.
+
+DevArt is not affiliated with or endorsed by the Joomla! Project or Open Source Matters, Inc.
+Joomla! is a registered trademark of Open Source Matters, Inc.

@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.2.4 — 2026-12-14
+
+- Relicensed first-party code to GNU GPL version 3 or later (`GPL-3.0-or-later`)
+- Ship the full GPL-3.0 license text in the repository, package ZIP, and every inner extension ZIP
+- GitHub repository rename URLs: `joomla-devart-rss-widgets` → `devart-rss-widgets` (update server, info, changelog)
+- Administrator dashboard external hubs (GitHub, JED, Demo) with update-site migration for the renamed update.xml URL
+
+## 1.2.3 — 2026-11-02
+
+Public release: Cloudflare-friendly embeds, UTF-8 truncation fix, admin hygiene.
+
 ## 1.2.2 — 2026-10-21
 
 Stability, security and maintainability release after the full A–E audit cycle.

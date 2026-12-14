@@ -1,5 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <changelogs>
+    <changelog>
+        <element>pkg_devartrsswidgets</element>
+        <type>package</type>
+        <version>1.2.4</version>
+        <change>
+            <item>First-party code licensed under GNU GPL version 3 or later (GPL-3.0-or-later)</item>
+            <item>Full GPL-3.0 license text shipped in the package ZIP and every inner extension ZIP</item>
+            <item>GitHub repository rename URLs: joomla-devart-rss-widgets to devart-rss-widgets</item>
+            <item>Administrator dashboard external hubs (GitHub, JED, Demo) and update-site URL migration</item>
+        </change>
+        <note>
+            <item>Requires Joomla 6.0+ and PHP 8.3+</item>
+            <item>Install or update using the full pkg_devartrsswidgets package only</item>
+        </note>
+    </changelog>
+
 
     <changelog>
         <element>pkg_devartrsswidgets</element>
