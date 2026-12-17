@@ -4,7 +4,7 @@ Professional RSS and Joomla Content widget platform for Joomla 6, designed for p
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.2.4-orange)
+![Release](https://img.shields.io/badge/Version-1.2.5-orange)
 ![License](https://img.shields.io/badge/License-GPL--3.0--or--later-red)
 
 ---
@@ -294,13 +294,37 @@ Not Supported:
 
 ## Current Version
 
-1.2.4
+1.2.5
+
+---
+
+## Version 1.2.5
+
+### What's New in 1.2.5
+
+- Blocked additional non-public IP ranges in UrlPolicy (CGNAT, NAT64, 6to4, Teredo, IPv4/IPv6 multicast)
+- Stopped deleting administrator component script.php so uninstall preserve/drop can run
+- Hardened embed id/target and site layout against array request parameters (no HTTP 500)
+- Preserved opted-in cache/uploads across Joomla media removeFiles on uninstall (preflight staging, safe rollback, stash retained on failure)
+- Hardened legacy view=embed id[] against TypeError
+- fetch.cron now calls sendHeaders() so Content-Type / Cache-Control / X-Robots-Tag are sent
+- Enable content and task plugins on fresh install and discover_install only
+- Replaced deprecated getQuery(true) with createQuery()
+
+### Compatibility
+
+- Existing RSS and Joomla Content widgets remain fully compatible
+- Existing embeds continue to function
+- Existing scheduler and cron workflows remain valid
+- No database migration required from 1.2.4
 
 ---
 
 ## Version 1.2.4
 
-### What's New in 1.2.4
+Previous public release.
+
+### Highlights in 1.2.4
 
 - First-party code licensed under GNU GPL version 3 or later (GPL-3.0-or-later)
 - Full GPL-3.0 license text shipped in the package ZIP and every inner extension ZIP
@@ -318,7 +342,7 @@ Not Supported:
 
 ## Version 1.2.3
 
-Previous public release.
+Earlier public release.
 
 ### Highlights in 1.2.3
 

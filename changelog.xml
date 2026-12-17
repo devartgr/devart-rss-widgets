@@ -3,6 +3,29 @@
     <changelog>
         <element>pkg_devartrsswidgets</element>
         <type>package</type>
+        <version>1.2.5</version>
+        <fix>
+            <item>Blocked additional non-public IP ranges in UrlPolicy (CGNAT, NAT64, 6to4, Teredo, IPv4/IPv6 multicast)</item>
+            <item>Stopped deleting administrator component script.php so uninstall preserve/drop can run</item>
+            <item>Hardened embed id/target and site layout against array request parameters (no HTTP 500)</item>
+            <item>Preserved opted-in cache/uploads across Joomla media removeFiles on uninstall (preflight staging, safe rollback, stash retained on failure)</item>
+            <item>Hardened legacy view=embed id[] against TypeError</item>
+        </fix>
+        <change>
+            <item>fetch.cron now calls sendHeaders() so Content-Type / Cache-Control / X-Robots-Tag are sent</item>
+            <item>Enable content and task plugins on fresh install and discover_install only</item>
+            <item>Replaced deprecated getQuery(true) with createQuery()</item>
+        </change>
+        <note>
+            <item>Requires Joomla 6.0+ and PHP 8.3+</item>
+            <item>Install or update using the full pkg_devartrsswidgets package only</item>
+            <item>Safe update from 1.2.4. No database migration</item>
+        </note>
+    </changelog>
+
+    <changelog>
+        <element>pkg_devartrsswidgets</element>
+        <type>package</type>
         <version>1.2.4</version>
         <change>
             <item>First-party code licensed under GNU GPL version 3 or later (GPL-3.0-or-later)</item>

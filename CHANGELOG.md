@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.2.5 — 2026-12-17
+
+- Blocked additional non-public IP ranges in `UrlPolicy` (CGNAT, NAT64, 6to4, Teredo, IPv4/IPv6 multicast)
+- Stopped deleting administrator component `script.php` so uninstall preserve/drop can run
+- Hardened embed `id`/`target` and site `layout` against array request parameters (no HTTP 500)
+- Preserved opted-in cache/uploads across Joomla media `removeFiles` on uninstall (preflight staging abort on failure, empty placeholders for core cleanup, stash retained if restore or rollback fails)
+- Replaced deprecated `getQuery(true)` with `createQuery()` (RW-04)
+- Hardened legacy `view=embed` `id[]` against TypeError
+- `fetch.cron` now calls `sendHeaders()` so Content-Type / Cache-Control / X-Robots-Tag are sent
+- Enable content and task plugins on fresh install and `discover_install` only
+
 ## 1.2.4 — 2026-12-14
 
 - Relicensed first-party code to GNU GPL version 3 or later (`GPL-3.0-or-later`)
